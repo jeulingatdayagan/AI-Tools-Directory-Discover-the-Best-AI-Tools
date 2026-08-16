@@ -49,6 +49,13 @@
     "icon": "⌨️"
   },
   {
+    "name": "Agent QA",
+    "category": "Coding",
+    "description": "CLI and MCP application QA for natural-language web/mobile tests. FSL source-available, not OSI open source; each release converts to Apache-2.0 after two years. Model, browser, or device providers may charge.",
+    "url": "https://github.com/vostride/agent-qa",
+    "icon": "🧪"
+  },
+  {
     "name": "Notion AI",
     "category": "Productivity",
     "description": "AI writing and productivity assistant.",
